@@ -5,7 +5,7 @@ st.set_page_config(
     page_icon="🛣️",
 )
 
-st.image("./resource/banner.png", use_column_width="always")
+st.image("./resource/banner.png")
 st.divider()
 st.title("Road Damage Detection Application")
 
@@ -25,6 +25,10 @@ st.markdown(
 
     You can select the apps from the sidebar to try and experiment with any kind of input **(realtime-webcam, video and images)** depends on your use case.
 
+    Resources:
+    - https://figshare.com/articles/dataset/RDD2022_-_The_multi-national_Road_Damage_Dataset_released_through_CRDDC_2022/21431547?file=38030910
+    - https://www.researchgate.net/publication/350199109_Global_Road_Damage_Detection_State-of-the-art_Solutions
+    
     #### License and Citations
     - Road Damage Dataset from Crowdsensing-based Road Damage Detection Challenge (CRDDC2022)
     - All rights reserved on YOLOv8 license permits by [Ultralytics](https://github.com/ultralytics/ultralytics) and [Streamlit](https://streamlit.io/) framework

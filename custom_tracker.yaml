@@ -1,0 +1,15 @@
+# YOLOv8 custom tracker configuration for road damage detection
+# Focused on fast initialization for new objects (potholes) entering the frame.
+
+tracker_type: botsort  # tracker type, ['botsort', 'bytetrack']
+track_high_thresh: 0.3 # threshold for the first association
+track_low_thresh: 0.1  # threshold for the second association
+new_track_thresh: 0.35 # threshold for initializing a new track (Aggressive)
+track_buffer: 60       # buffer to keep lost tracks (longer memory)
+match_thresh: 0.7      # threshold for matching tracks (more inclusive)
+# Motion compensation
+gmc_method: sparseOptFlow # more accurate motion compensation
+# BoTSORT specific
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: False # ReID is often too slow for real-time and prone to error with similar cracks
